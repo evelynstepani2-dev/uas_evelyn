@@ -43,7 +43,7 @@ function App() {
 
       {/* Footer */}
       <footer className="bg-gray-900 text-white p-6 text-center mt-6">
-        <p>UAS - Ariyansyah - 2503311041</p>
+        <p>UAS - Evelyn - 2503312095</p>
       </footer>
     </div>
   );
